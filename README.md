@@ -48,28 +48,35 @@ Senha de todos: `senai123`
 
 ## Demanda 01 — Mapa da arquitetura
 
-**Responsável:** _escreva seu nome aqui_
+**Responsável:** _Jordanna de Jesus Ribeiro Porto_
 
 ### 1. Apps do projeto
 
 | App | O que ela guarda ou faz |
 |---|---|
-| `empresa` | |
+| `empresa`| |
 | `contas` | |
-| `chamados` | |
+| `chamados` |Onde se encontra todas as configurações e rotas do aplicativo Chamados|
 
 ### 2. Caminho de cada página
 
 | Página (URL) | Arquivo de URLs | Função na view | Model(s) usados | Template |
 |---|---|---|---|---|
-| `/chamados/` | | | | |
-| `/chamados/novo/` | | | | |
-| `/` (painel) | | | | |
-| `/chamados/<id>/` | | | | |
+| `/chamados/` |chamados/urls.py|lista_chamados | Chamado | templates/chamados/lista.html|
+| `/chamados/novo/`|chamados/urls.py | novo_chamado | Chamado | templates/chamados/novo.html|
+| `/` (painel)  |config/urls.py | painel | Chamado | templates/chamados/painel.html|
+| `/chamados/<id>/` |chamados/urls.py | detalhe_chamado | Chamado | templates/chamados/detalhe.html|
 
 ### 3. Perguntas
 
 1. Qual arquivo diz ao Django que as apps `empresa`, `contas` e `chamados` fazem parte do projeto?
+O arquivo config/settings.py, na parte INSTALLED_APPS, onde ficam registradas as aplicações utilizadas no projeto
+
 2. Por que o model `Chamado` tem dois campos ligados ao model `User` (`solicitante` e `tecnico`)?
+Porque cada campo possui uma função diferente: um indica a pessoa que abriu o chamado e o outro identifica o técnico encarregado de atendê-lo
+
 3. Em qual arquivo fica o cabeçalho azul que aparece em todas as páginas?
+Ele fica no arquivo base dos templates, localizado em templates/base.html, que é utilizado como estrutura para as demais páginas
+
 4. Você percebeu algo estranho no sistema enquanto navegava? Anote aqui (vamos usar na próxima aula).
+É importante verificar se os usuários estão conseguindo acessar páginas ou utilizar funções que deveriam ser permitidas somente para determinados perfis
