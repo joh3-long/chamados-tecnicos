@@ -7,10 +7,10 @@ assignees: ''
 ---
 
 ## Descrição 
-O que está errado em uma ou duas frases.
+O que está errado, em uma ou duas frases.
 
 ## Onde está
-Arquivo, função e linha (quando localizados)
+Arquivo, função e linha (quando localizados).
 
 ## Como reproduzir 
 1.
